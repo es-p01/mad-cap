@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Anime List</string>
+    <string name="search_anime">Search anime name</string>
+    <string name="press_long_to_delete">Press long to delete</string>
+    <string name="add_anime_to_list">Add an anime to your list!</string>
+    <string name="season">Seasons</string>
+    <string name="episode">Episodes</string>
+    <string name="progress">Progress</string>
+    <string name="okay">OK</string>
+    <string name="empty_fields_err">Fields can\'t be empty or have the wrong value!</string>
+    <string name="edit_anime_list_item">Edit</string>
+    <string name="name">Name</string>
+
+</resources>
